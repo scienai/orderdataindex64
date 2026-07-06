@@ -9,10 +9,10 @@ import (
 	"strings"
 	"sync"
 
-	"linbo.ga/toolfunc"
+	"github.com/scienai/toolfunc"
 
-	"linbo.ga/orderdata"
-	"linbo.ga/orderthumb"
+	"github.com/scienai/orderdata"
+	"github.com/scienai/orderthumb"
 )
 
 type OrIterator struct {

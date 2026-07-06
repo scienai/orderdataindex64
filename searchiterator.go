@@ -9,10 +9,10 @@ import (
 	"sync"
 	"time"
 
-	"linbo.ga/toolfunc"
+	"github.com/scienai/toolfunc"
 
-	"linbo.ga/orderdata"
-	"linbo.ga/orderthumb"
+	"github.com/scienai/orderdata"
+	"github.com/scienai/orderthumb"
 )
 
 type SearchIterator struct {

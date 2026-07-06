@@ -21,9 +21,9 @@ import (
 	"sync/atomic"
 	"time"
 
-	"linbo.ga/orderdata"
-	"linbo.ga/orderthumb"
-	"linbo.ga/toolfunc"
+	"github.com/scienai/orderdata"
+	"github.com/scienai/orderthumb"
+	"github.com/scienai/toolfunc"
 )
 
 var tempnameidsvalpool *sync.Pool

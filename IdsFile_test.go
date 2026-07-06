@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"linbo.ga/toolfunc"
+	"github.com/scienai/toolfunc"
 )
 
 func TestIdsQuickFindEqual(t *testing.T) {
